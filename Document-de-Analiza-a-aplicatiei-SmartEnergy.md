@@ -77,17 +77,17 @@ Automatic interaction - cerinte ce includ detectarea si interactiunea automata
 
 ### Planning Poker results
 
-| *P = Prioritate; *D = Dificultate; 5 = max priority / dif                                                  | Johnny P/D | Alexandra P/D | Darius P/D | Ștefan P/D | Andrei P/D | Călin P/D  | Medie |   |   |   |
-|------------------------------------------------------------------------------------------------------------|------------|---------------|------------|------------|------------|------------|-------|---|---|---|
-| Comunicarea dintre mai multe device-uri care se afla in aceeasi cladire                                    | 4/3        | 4/4           | 4/4        | 2/4        | 3/4        | 4/4        | 3.5   |   |   |   |
-| Invatare automata a obiceiurilor utilizatorului pentru a interactiona cu device-urile si a reduce consumul | 5/2        | 5/3           | 4/5        | 3/5        | 4/5        | 3/5        | 4     |   |   |   |
-| Conectarea cu alte device-uri smart pentru a prelua informatii de utilizare a acestora                     | 3/3        | 3/3           | 3/3        | 3/4        | 3/4        | 3/3        | 3     |   |   |   |
-| Eficientizarea operatiilor pentru a reduce energia consumata de catre sursa                                | 3/4        | 3/4           | 3/4        | 4/3        | 3/3        | 4/3        | 3.33  |   |   |   |
-| Detectarea valorilor anormale a device-urilor                                                              | 3/4        | 4/3           | 3/3        | 4/3        | 4/2        | 4/2        | 3.6   |   |   |   |
-| Interactiune automata - inchidere si pornirea device-urilor in functie de setarile utilizatorului          | 4/2        | 4/2           | 4/2        | 3/3        | 4/1        | 5/1        | 4     |   |   |   |
-| Monitorizarea consumului device-urilor conectate                                                           | 4/3        | 4/3           | 4/2        | 4/2        | 4/3        | 5/3        | 4.16  |   |   |   |
-| Alertarea utilizatorilor asupra utilizarii energiei in mod ineficient.                                     | 3/2        | 3/2           | 3/3        | 3/3        | 3/1        | 3/1        | 3     |   |   |   |
-| Sfaturi de micsorare a consumului                                                                          | 3/3        | 2/2           | 4/4        | 2/2        | 2/1        | 3/2        | 2.6   |   |   |   |
+| *P = Prioritate; *D = Dificultate; 5 = max priority / dif                                                  | Johnny P/D | Alexandra P/D | Darius P/D | Ștefan P/D | Andrei P/D | Călin P/D  | Medie |
+|------------------------------------------------------------------------------------------------------------|------------|---------------|------------|------------|------------|------------|-------|
+| Comunicarea dintre mai multe device-uri care se afla in aceeasi cladire                                    | 4/3        | 4/4           | 4/4        | 2/4        | 3/4        | 4/4        | 3.5   |
+| Invatare automata a obiceiurilor utilizatorului pentru a interactiona cu device-urile si a reduce consumul | 5/2        | 5/3           | 4/5        | 3/5        | 4/5        | 3/5        | 4     |
+| Conectarea cu alte device-uri smart pentru a prelua informatii de utilizare a acestora                     | 3/3        | 3/3           | 3/3        | 3/4        | 3/4        | 3/3        | 3     |
+| Eficientizarea operatiilor pentru a reduce energia consumata de catre sursa                                | 3/4        | 3/4           | 3/4        | 4/3        | 3/3        | 4/3        | 3.33  |
+| Detectarea valorilor anormale a device-urilor                                                              | 3/4        | 4/3           | 3/3        | 4/3        | 4/2        | 4/2        | 3.6   |
+| Interactiune automata - inchidere si pornirea device-urilor in functie de setarile utilizatorului          | 4/2        | 4/2           | 4/2        | 3/3        | 4/1        | 5/1        | 4     |
+| Monitorizarea consumului device-urilor conectate                                                           | 4/3        | 4/3           | 4/2        | 4/2        | 4/3        | 5/3        | 4.16  |
+| Alertarea utilizatorilor asupra utilizarii energiei in mod ineficient.                                     | 3/2        | 3/2           | 3/3        | 3/3        | 3/1        | 3/1        | 3     |
+| Sfaturi de micsorare a consumului                                                                          | 3/3        | 2/2           | 4/4        | 2/2        | 2/1        | 3/2        | 2.6   |
 
 
 ### Prioritatea cerințelor
